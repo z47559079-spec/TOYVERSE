@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3f8">
+  <meta name="description" content="TOYVERSE - دنیای عروسک‌های کلکسیونی و جعبه‌های سورپرایزی">
+  <title>TOYVERSE | Collect Your Happiness</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="announcement" data-i18n="announcement">
+    🎁 دنیای عروسک‌های خاص منتظر توست!
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      TOY<span>VERSE</span><b>✦</b>
+    </a>
+
+    <nav class="nav">
+      <a href="#home" data-i18n="home">خانه</a>
+      <a href="#categories" data-i18n="categories">دسته‌بندی‌ها</a>
+      <a href="#products" data-i18n="products">محصولات</a>
+      <a href="#about" data-i18n="about">درباره ما</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="languageBtn" class="language-btn" type="button">EN</button>
+      <a href="favorites.html" class="icon-btn" aria-label="Favorites">♡</a>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">🛍️</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="eyebrow">
+          ✨ YOUR HAPPY LITTLE WORLD
+        </span>
+
+        <h1 data-i18n="heroTitle">
+          دنیای کوچولوی<br>
+          <span>شادی‌های بزرگ!</span>
+        </h1>
+
+        <p data-i18n="heroText">
+          وارد دنیای عروسک‌های فانتزی شو و کلکسیون
+          رویایی خودت را بساز.
+        </p>
+
+        <a href="#products" class="main-btn" data-i18n="shopNow">
+          همین حالا خرید کن ✨
+        </a>
+
+        <div class="hero-note" data-i18n="heroNote">
+          💗 هر جعبه، یک سورپرایز دوست‌داشتنی!
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="images/hero-toys.png"
+          alt="Cute TOYVERSE collectible toys"
+          onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback')"
+        >
+        <span class="floating-star star-one">✦</span>
+        <span class="floating-star star-two">♡</span>
+        <span class="floating-star star-three">✧</span>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <span data-i18n="collectionLabel">EXPLORE THE MAGIC</span>
+        <h2 data-i18n="categoryTitle">دنیای رنگارنگ ما 🌈</h2>
+      </div>
+
+      <div class="category-grid">
+        <a href="#products" class="category-card pink">
+          <span>🎁</span>
+          <h3 data-i18n="cat1">جعبه سورپرایزی</h3>
+        </a>
+
+        <a href="#products" class="category-card purple">
+          <span>🧸</span>
+          <h3 data-i18n="cat2">عروسک پولیشی</h3>
+        </a>
+
+        <a href="#products" class="category-card yellow">
+          <span>🌟</span>
+          <h3 data-i18n="cat3">فیگور کلکسیونی</h3>
+        </a>
+
+        <a href="#products" class="category-card mint">
+          <span>🐱</span>
+          <h3 data-i18n="cat4">مینی عروسک</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <span>OUR FAVORITES</span>
+        <h2 data-i18n="featuredTitle">محبوب‌ترین کوچولوها 💕</h2>
+        <p data-i18n="featuredText">منتخب‌های دوست‌داشتنی TOYVERSE</p>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about-banner" id="about">
+      <div>
+        <span>WELCOME TO TOYVERSE</span>
+        <h2 data-i18n="aboutTitle">اینجا شادی جمع‌آوری می‌شود!</h2>
+        <p data-i18n="aboutText">
+          هر عروسک یک شخصیت خاص و هر کلکسیون یک دنیای جدید است.
+        </p>
+      </div>
+      <span class="about-emoji">🧸💗</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">TOY<span>VERSE</span>✦</a>
+    <p data-i18n="footer">با عشق برای عاشقان عروسک ساخته شده است 💗</p>
+    <small>© 2026 TOYVERSE. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>
