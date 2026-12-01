@@ -417,3 +417,149 @@ button {
     font-size: 45px;
   }
 }
+
+/* WELCOME SCREEN */
+
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 20%, #ffd1e4, transparent 35%),
+    radial-gradient(circle at 85% 80%, #d8ccff, transparent 35%),
+    linear-gradient(135deg, #fff0f6, #fff6d9);
+  transition: opacity .7s, visibility .7s;
+}
+
+.welcome-screen.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.welcome-content {
+  width: 90%;
+  max-width: 650px;
+  padding: 35px 20px;
+  text-align: center;
+  animation: welcomeAppear 1s ease;
+}
+
+.welcome-logo {
+  font-size: clamp(35px, 7vw, 55px);
+  font-weight: 800;
+  color: #ff6197;
+}
+
+.welcome-logo span {
+  color: #9575f5;
+}
+
+.welcome-toys {
+  font-size: clamp(65px, 12vw, 100px);
+  margin: 20px 0;
+  animation: toyBounce 2.5s infinite;
+}
+
+.welcome-small {
+  color: #9875f5;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.welcome-content h1 {
+  font-size: clamp(30px, 6vw, 48px);
+  line-height: 1.5;
+  margin: 15px 0;
+  color: #40354b;
+}
+
+.welcome-content h1 span {
+  color: #ff6197;
+}
+
+.welcome-content p {
+  color: #817489;
+  margin: 15px auto 28px;
+  max-width: 450px;
+}
+
+.welcome-button {
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #ff6197, #a17afa);
+  color: white;
+  padding: 16px 30px;
+  font-weight: 800;
+  font-size: 16px;
+  box-shadow: 0 10px 25px #ff619744;
+  transition: .3s;
+}
+
+.welcome-button:hover {
+  transform: translateY(-5px) scale(1.04);
+}
+
+.welcome-language {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  border: none;
+  background: white;
+  color: #ff6197;
+  padding: 10px 17px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+[dir="ltr"] .welcome-language {
+  right: auto;
+  left: 25px;
+}
+
+.welcome-footer {
+  color: #a18cae;
+  font-size: 11px;
+  font-weight: 800;
+  margin-top: 35px;
+  letter-spacing: 2px;
+}
+
+.welcome-decor {
+  position: absolute;
+  font-size: 55px;
+  color: #ff9fc4;
+  animation: toyBounce 3s infinite;
+}
+
+.decor-one { top: 12%; left: 12%; }
+.decor-two { bottom: 15%; right: 12%; color: #a78bfa; }
+.decor-three { top: 20%; right: 15%; color: #ffc44d; }
+
+@keyframes welcomeAppear {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes toyBounce {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
+
+@media(max-width: 500px) {
+  .welcome-content {
+    padding: 20px 12px;
+  }
+
+  .welcome-button {
+    font-size: 14px;
+    padding: 14px 20px;
+  }
+}
