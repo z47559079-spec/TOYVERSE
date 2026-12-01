@@ -53,6 +53,22 @@ const translations = {
   }
 };
 
+/* Add these keys inside translations.fa */
+
+welcomeSmall: "به دنیای شاد تو خوش آمدی",
+welcomeTitle: 'به دنیای رنگارنگ ما<br><span>خوش اومدی!</span>',
+welcomeText: "اینجا پر از عروسک‌های بامزه و سورپرایزهای دوست‌داشتنیه!",
+welcomeButton: "ورود به دنیای TOYVERSE",
+welcomeFooter: "شادی رو جمع‌آوری کن 💗"
+
+/* Add these keys inside translations.en */
+
+welcomeSmall: "WELCOME TO YOUR HAPPY WORLD",
+welcomeTitle: 'WELCOME TO OUR<br><span>COLORFUL WORLD!</span>',
+welcomeText: "Discover adorable toys and lovely surprises!",
+welcomeButton: "ENTER TOYVERSE",
+welcomeFooter: "COLLECT YOUR HAPPINESS 💗"
+
 const products = [
   {
     id: 1,
@@ -168,3 +184,23 @@ document.getElementById("languageBtn")
   .addEventListener("click", changeLanguage);
 
 renderProducts();
+
+const welcomeLanguageBtn =
+  document.getElementById("welcomeLanguageBtn");
+
+const enterStore =
+  document.getElementById("enterStore");
+
+const welcomeScreen =
+  document.getElementById("welcomeScreen");
+
+welcomeLanguageBtn.addEventListener("click", () => {
+  changeLanguage();
+
+  welcomeLanguageBtn.textContent =
+    currentLanguage === "fa" ? "EN" : "FA";
+});
+
+enterStore.addEventListener("click", () => {
+  welcomeScreen.classList.add("hide");
+});
